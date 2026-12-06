@@ -16,6 +16,8 @@
 
 I build and lead the delivery of **secure, maintainable software**—from backend architecture and integrations to production deployment. I have **8+ years of experience** across financial technology, multi-tenant SaaS, and enterprise applications.
 
+**Currently:** taking a multi-tenant SaaS platform from pilot to production 🚀
+
 <br />
 
 ## Tech stack
