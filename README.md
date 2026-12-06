@@ -21,6 +21,16 @@ I care about choosing the simplest architecture that will still hold up in produ
 
 <br />
 
+## GitHub activity
+
+<img src="./assets/contribution-insights.svg" width="100%" alt="GitHub contribution history: 286 in 2021, 1,099 in 2022, 1,364 in 2023, 792 in 2024, 2,283 in 2025, and 5,025 in 2026 year-to-date. Total since 2021: 10,849." />
+
+<sub>Snapshot as of December 6, 2026, based on my recorded GitHub profile counts. Excludes Azure DevOps and other platforms. Contribution volume measures activity, not code quality.</sub>
+
+Most of my professional work lives in private repositories. The native contribution graph below provides the ongoing activity view without exposing proprietary code.
+
+<br />
+
 ## Tech stack
 
 <table>
@@ -56,6 +66,8 @@ I care about choosing the simplest architecture that will still hold up in produ
 ## AI-assisted engineering
 
 I use AI as part of a disciplined software engineering workflow, not as a replacement for engineering judgment.
+
+<img src="./assets/engineering-workflow.svg" width="100%" alt="Four stages of AI-assisted engineering: specify, design, implement, validate, with human accountability throughout." />
 
 - **Specification-driven development:** establish requirements, acceptance criteria, and project-wide engineering standards before implementation.
 - **Architecture decisions:** document trade-offs through ADRs and review decisions with the team.
@@ -103,26 +115,7 @@ I use AI as part of a disciplined software engineering workflow, not as a replac
 
 A high-level illustration of the platform's architectural approach. The logical capabilities shown below are illustrative, not an exact inventory of production modules.
 
-```mermaid
-flowchart TD
-    A["Next.js · Customer websites"] --> C
-    B["React · Admin dashboard"] --> C
-    subgraph C[".NET modular monolith"]
-        direction TB
-        M["Domain modules · CQRS · Explicit contracts"]
-        N["Architecture tests · Module boundary enforcement"]
-        N -. verifies .-> M
-    end
-    C --> T["Tenant resolution and data access"]
-    T --> S[("Shared tenant database")]
-    T --> D[("Dedicated tenant databases")]
-    classDef front fill:#e0e7ff,stroke:#6366f1,color:#312e81
-    classDef core fill:#dbeafe,stroke:#3b82f6,color:#1e3a8a
-    classDef data fill:#d1fae5,stroke:#10b981,color:#064e3b
-    class A,B front
-    class M,N,T core
-    class S,D data
-```
+<img src="./assets/prime-ready-architecture.svg" width="100%" alt="Logical Prime Ready architecture: Next.js and React connect to a .NET modular monolith with CQRS and architecture tests, then tenant resolution routes access to shared or dedicated tenant databases." />
 
 **Design decisions:** clear module boundaries, architecture tests to guard against unintended cross-module dependencies, and a hybrid tenancy model that allows shared and dedicated databases to coexist behind the same application. The architecture is designed to support selective service extraction when scale or operational requirements justify it.
 
@@ -139,30 +132,5 @@ flowchart TD
 ## Professional focus
 
 Backend engineering and API integrations · SaaS architecture and multi-tenancy · Application modernization · Technical leadership and architecture consulting · AI-assisted software delivery
-
-## GitHub activity
-
-<div align="center">
-
-| GitHub member since | Professional experience | 2026 contributions (YTD) | Contributions since 2021 |
-| :---: | :---: | :---: | :---: |
-| **2014** | **8+ years** | **5,025** | **10,849** |
-
-</div>
-
-| Year | GitHub contributions |
-| --- | ---: |
-| 2021 | 286 |
-| 2022 | 1,099 |
-| 2023 | 1,364 |
-| 2024 | 792 |
-| 2025 | 2,283 |
-| 2026 (YTD) | 5,025 |
-
-*Contribution snapshot as of December 6, 2026, based on my recorded GitHub profile counts. These figures exclude Azure DevOps and other platforms; contribution volume measures activity, not code quality.*
-
-Most of my professional work lives in private repositories. GitHub's native contribution graph provides the ongoing activity view without revealing proprietary source code.
-
-<br />
 
 <img src="./assets/footer.svg" width="100%" alt="" />
