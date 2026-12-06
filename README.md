@@ -37,7 +37,7 @@ I value clear requirements, maintainable architecture, tests, thoughtful code re
 
 ### GitHub stats
 
-![Ahmed's GitHub stats](https://github-readme-stats.vercel.app/api?username=ahmedhemdan21&show_icons=true&hide_border=true&count_private=true)
+![Ahmed's GitHub contribution streak](https://streak-stats.demolab.com?user=ahmedhemdan21&hide_border=true)
 
 > Most of my professional work lives in private repositories. My public GitHub activity does not represent the full scope of my engineering work.
 
