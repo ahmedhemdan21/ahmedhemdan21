@@ -24,8 +24,5 @@ Hands-on technical leadership and backend engineering for production financial a
 
 I value clear requirements, maintainable architecture, tests, thoughtful code reviews, and reliable delivery. I use AI-assisted development tools when useful, while remaining accountable for engineering decisions and quality.
 
-### Connect
-
-- [Upwork — Freelance projects & technical leadership](https://www.upwork.com/freelancers/~0109113ab55e081f69)
 
 > Most of my professional work lives in private repositories. My public GitHub activity does not represent the full scope of my engineering work.
