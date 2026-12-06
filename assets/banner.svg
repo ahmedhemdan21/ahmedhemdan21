@@ -87,7 +87,7 @@
         <text x="822" y="162"><tspan fill="#93C5FD">Role</tspan><tspan fill="#E2E8F0"> = </tspan><tspan fill="#FCD34D">"Technical Lead"</tspan><tspan fill="#E2E8F0">,</tspan></text>
         <text x="822" y="184"><tspan fill="#93C5FD">Stack</tspan><tspan fill="#E2E8F0"> = [</tspan><tspan fill="#FCD34D">".NET"</tspan><tspan fill="#E2E8F0">, </tspan><tspan fill="#FCD34D">"React"</tspan><tspan fill="#E2E8F0">],</tspan></text>
         <text x="822" y="206"><tspan fill="#93C5FD">Focus</tspan><tspan fill="#E2E8F0"> = </tspan><tspan fill="#FCD34D">"SaaS &amp; FinTech"</tspan><tspan fill="#E2E8F0">,</tspan></text>
-        <text x="822" y="228"><tspan fill="#93C5FD">Location</tspan><tspan fill="#E2E8F0"> = </tspan><tspan fill="#FCD34D">"Cairo"</tspan></text>
+        <text x="822" y="228"><tspan fill="#93C5FD">AI</tspan><tspan fill="#E2E8F0"> = [</tspan><tspan fill="#FCD34D">"Azure OpenAI"</tspan><tspan fill="#E2E8F0">, </tspan><tspan fill="#FCD34D">"Speech"</tspan><tspan fill="#E2E8F0">]</tspan></text>
         <text x="790" y="250" fill="#E2E8F0">};</text>
         <rect class="cursor" x="812" y="238" width="8" height="16" fill="#A5B4FC"/>
       </g>
