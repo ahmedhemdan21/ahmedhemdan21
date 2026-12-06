@@ -81,13 +81,13 @@
       <circle cx="828" cy="70" r="5.5" fill="#34D399"/>
       <text class="mono" x="1128" y="75" font-size="12" fill="#64748B" text-anchor="end">Engineer.cs</text>
 
-      <g class="mono" font-size="14" xml:space="preserve">
+      <g class="mono" font-size="14" xml:space="preserve" style="white-space:pre">
         <text x="790" y="118"><tspan fill="#C084FC">var</tspan><tspan fill="#E2E8F0"> me = </tspan><tspan fill="#C084FC">new</tspan><tspan fill="#5EEAD4"> Engineer</tspan></text>
         <text x="790" y="140" fill="#E2E8F0">{</text>
-        <text x="790" y="162"><tspan fill="#93C5FD">    Role</tspan><tspan fill="#E2E8F0"> = </tspan><tspan fill="#FCD34D">"Technical Lead"</tspan><tspan fill="#E2E8F0">,</tspan></text>
-        <text x="790" y="184"><tspan fill="#93C5FD">    Stack</tspan><tspan fill="#E2E8F0"> = [</tspan><tspan fill="#FCD34D">".NET"</tspan><tspan fill="#E2E8F0">, </tspan><tspan fill="#FCD34D">"React"</tspan><tspan fill="#E2E8F0">],</tspan></text>
-        <text x="790" y="206"><tspan fill="#93C5FD">    Focus</tspan><tspan fill="#E2E8F0"> = </tspan><tspan fill="#FCD34D">"SaaS &amp; FinTech"</tspan><tspan fill="#E2E8F0">,</tspan></text>
-        <text x="790" y="228"><tspan fill="#93C5FD">    Location</tspan><tspan fill="#E2E8F0"> = </tspan><tspan fill="#FCD34D">"Cairo"</tspan></text>
+        <text x="822" y="162"><tspan fill="#93C5FD">Role</tspan><tspan fill="#E2E8F0"> = </tspan><tspan fill="#FCD34D">"Technical Lead"</tspan><tspan fill="#E2E8F0">,</tspan></text>
+        <text x="822" y="184"><tspan fill="#93C5FD">Stack</tspan><tspan fill="#E2E8F0"> = [</tspan><tspan fill="#FCD34D">".NET"</tspan><tspan fill="#E2E8F0">, </tspan><tspan fill="#FCD34D">"React"</tspan><tspan fill="#E2E8F0">],</tspan></text>
+        <text x="822" y="206"><tspan fill="#93C5FD">Focus</tspan><tspan fill="#E2E8F0"> = </tspan><tspan fill="#FCD34D">"SaaS &amp; FinTech"</tspan><tspan fill="#E2E8F0">,</tspan></text>
+        <text x="822" y="228"><tspan fill="#93C5FD">Location</tspan><tspan fill="#E2E8F0"> = </tspan><tspan fill="#FCD34D">"Cairo"</tspan></text>
         <text x="790" y="250" fill="#E2E8F0">};</text>
         <rect class="cursor" x="812" y="238" width="8" height="16" fill="#A5B4FC"/>
       </g>
