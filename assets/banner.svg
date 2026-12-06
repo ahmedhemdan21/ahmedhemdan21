@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Ahmed Hemdan — Technical Lead and Senior .NET Engineer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B1020"/>
+      <stop offset="0.55" stop-color="#111733"/>
+      <stop offset="1" stop-color="#1A1240"/>
+    </linearGradient>
+    <radialGradient id="orbA" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#6366F1" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#6366F1" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orbB" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#A855F7" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#A855F7" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="name" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#C7D2FE"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#6366F1"/>
+      <stop offset="1" stop-color="#A855F7"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#FFFFFF" stroke-opacity="0.04" stroke-width="1"/>
+    </pattern>
+    <clipPath id="frame"><rect width="1200" height="320" rx="18"/></clipPath>
+    <style>
+      .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'Cascadia Code', SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace; }
+      .pulse { animation: pulse 7s ease-in-out infinite; transform-origin: center; transform-box: fill-box; }
+      .pulse2 { animation: pulse 9s ease-in-out infinite reverse; transform-origin: center; transform-box: fill-box; }
+      .cursor { animation: blink 1.1s steps(1) infinite; }
+      .rise { animation: rise .9s ease-out both; }
+      .rise2 { animation: rise .9s .15s ease-out both; }
+      .rise3 { animation: rise .9s .3s ease-out both; }
+      .card { animation: rise 1s .2s ease-out both; }
+      @keyframes pulse { 0%,100% { transform: scale(1); opacity: .9 } 50% { transform: scale(1.12); opacity: 1 } }
+      @keyframes blink { 0%,100% { opacity: 1 } 50% { opacity: 0 } }
+      @keyframes rise { from { opacity: 0; transform: translateY(10px) } to { opacity: 1; transform: translateY(0) } }
+    </style>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="320" fill="url(#bg)"/>
+    <rect width="1200" height="320" fill="url(#grid)"/>
+    <circle class="pulse" cx="980" cy="40" r="260" fill="url(#orbA)"/>
+    <circle class="pulse2" cx="160" cy="330" r="220" fill="url(#orbB)"/>
+    <rect y="316" width="1200" height="4" fill="url(#accent)"/>
+
+    <!-- Left: identity -->
+    <g class="sans">
+      <g class="rise">
+        <rect x="80" y="62" width="374" height="30" rx="15" fill="#6366F1" fill-opacity="0.14" stroke="#818CF8" stroke-opacity="0.45"/>
+        <circle cx="98" cy="77" r="4" fill="#34D399"/>
+        <text x="112" y="82" font-size="13" font-weight="600" letter-spacing="2" fill="#C7D2FE">TECHNICAL LEAD · SENIOR .NET ENGINEER</text>
+      </g>
+      <text class="rise2" x="78" y="160" font-size="66" font-weight="800" letter-spacing="-1" fill="url(#name)">Ahmed Hemdan</text>
+      <text class="rise3" x="80" y="203" font-size="22" fill="#CBD5E1">Building secure, multi-tenant SaaS &amp; FinTech platforms</text>
+
+      <g class="rise3" font-size="14" font-weight="600" fill="#E0E7FF">
+        <rect x="80" y="230" width="62" height="30" rx="8" fill="#FFFFFF" fill-opacity="0.06" stroke="#FFFFFF" stroke-opacity="0.12"/>
+        <text x="111" y="250" text-anchor="middle">.NET</text>
+        <rect x="152" y="230" width="112" height="30" rx="8" fill="#FFFFFF" fill-opacity="0.06" stroke="#FFFFFF" stroke-opacity="0.12"/>
+        <text x="208" y="250" text-anchor="middle">DDD · CQRS</text>
+        <rect x="274" y="230" width="166" height="30" rx="8" fill="#FFFFFF" fill-opacity="0.06" stroke="#FFFFFF" stroke-opacity="0.12"/>
+        <text x="357" y="250" text-anchor="middle">Modular Monoliths</text>
+        <rect x="450" y="230" width="132" height="30" rx="8" fill="#FFFFFF" fill-opacity="0.06" stroke="#FFFFFF" stroke-opacity="0.12"/>
+        <text x="516" y="250" text-anchor="middle">Multi-tenancy</text>
+        <rect x="592" y="230" width="82" height="30" rx="8" fill="#FFFFFF" fill-opacity="0.06" stroke="#FFFFFF" stroke-opacity="0.12"/>
+        <text x="633" y="250" text-anchor="middle">8+ yrs</text>
+      </g>
+    </g>
+
+    <!-- Right: code card -->
+    <g class="card">
+      <rect x="770" y="52" width="374" height="224" rx="14" fill="#0B1020" fill-opacity="0.78" stroke="#FFFFFF" stroke-opacity="0.10"/>
+      <path d="M784 52h346a14 14 0 0 1 14 14v22H770V66a14 14 0 0 1 14-14z" fill="#FFFFFF" fill-opacity="0.04"/>
+      <circle cx="792" cy="70" r="5.5" fill="#F87171"/>
+      <circle cx="810" cy="70" r="5.5" fill="#FBBF24"/>
+      <circle cx="828" cy="70" r="5.5" fill="#34D399"/>
+      <text class="mono" x="1128" y="75" font-size="12" fill="#64748B" text-anchor="end">Engineer.cs</text>
+
+      <g class="mono" font-size="14" xml:space="preserve">
+        <text x="790" y="118"><tspan fill="#C084FC">var</tspan><tspan fill="#E2E8F0"> me = </tspan><tspan fill="#C084FC">new</tspan><tspan fill="#5EEAD4"> Engineer</tspan></text>
+        <text x="790" y="140" fill="#E2E8F0">{</text>
+        <text x="790" y="162"><tspan fill="#93C5FD">    Role</tspan><tspan fill="#E2E8F0"> = </tspan><tspan fill="#FCD34D">"Technical Lead"</tspan><tspan fill="#E2E8F0">,</tspan></text>
+        <text x="790" y="184"><tspan fill="#93C5FD">    Stack</tspan><tspan fill="#E2E8F0"> = [</tspan><tspan fill="#FCD34D">".NET"</tspan><tspan fill="#E2E8F0">, </tspan><tspan fill="#FCD34D">"React"</tspan><tspan fill="#E2E8F0">],</tspan></text>
+        <text x="790" y="206"><tspan fill="#93C5FD">    Focus</tspan><tspan fill="#E2E8F0"> = </tspan><tspan fill="#FCD34D">"SaaS &amp; FinTech"</tspan><tspan fill="#E2E8F0">,</tspan></text>
+        <text x="790" y="228"><tspan fill="#93C5FD">    Location</tspan><tspan fill="#E2E8F0"> = </tspan><tspan fill="#FCD34D">"Cairo"</tspan></text>
+        <text x="790" y="250" fill="#E2E8F0">};</text>
+        <rect class="cursor" x="812" y="238" width="8" height="16" fill="#A5B4FC"/>
+      </g>
+    </g>
+  </g>
+</svg>
